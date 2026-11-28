@@ -11,6 +11,7 @@ interface ProjectEntry {
     stack: string[];
     status: 'private' | 'public';
     image: string;
+    logo?: string;
     order: number;
   };
 }
@@ -36,6 +37,7 @@ const sorted = [...projects].sort((a, b) => a.data.order - b.data.order);
         stack={project.data.stack}
         status={project.data.status}
         image={project.data.image}
+        logo={project.data.logo}
         variant={i < 2 ? 'large' : 'small'}
       />
     ))

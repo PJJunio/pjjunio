@@ -1,0 +1,13 @@
+{
+  "title": "Campeões do Saber",
+  "badge": "Projeto social",
+  "description": "Plataforma da Associação Campeões do Saber, em Ponto Belo/ES, com site público e pré-inscrição gratuita em atividades de esporte, cultura e educação. Inclui painel para a equipe organizar inscrições e turmas, acompanhar aulas e frequência, com cuidados de privacidade e LGPD.",
+  "stack": ["PHP 8.4", "Laravel 13", "Filament 5", "Livewire 4", "PostgreSQL 17", "Docker", "Alpine.js", "LGPD"],
+  "status": "public",
+  "repoUrl": "https://github.com/PJJunio/campeoes-do-saber",
+  "siteUrl": "https://campeoesdosaber.com.br",
+  "image": "/IMG/campeoes-do-saber.jpg",
+  "detailImage": "/IMG/campeoes-do-saber.jpg",
+  "logo": "/IMG/campeoes-do-saber-logo.png",
+  "order": 6
+}

@@ -8,8 +8,10 @@ const projectSchema = z.object({
   stack: z.array(z.string()),
   status: z.enum(['private', 'public']),
   repoUrl: z.string().url().optional(),
+  siteUrl: z.string().url().optional(),
   image: z.string(),
   detailImage: z.string().optional(),
+  logo: z.string().optional(),
   order: z.number(),
 });
 

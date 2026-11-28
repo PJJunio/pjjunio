@@ -30,7 +30,7 @@ export const ui = {
     'about.eyebrow': 'Sobre',
     'about.title': 'Do desenho do domínio até o container em produção',
     'about.p1':
-      'Me chamo Paulo. Gosto de sistema bem arquitetado, camada separada e código que a próxima pessoa consegue ler. Moro no interior do Espírito Santo e trabalho com Java/Spring Boot e PHP/Symfony em projetos reais — de controle de estoque e SaaS de crediário a um sistema educacional de médio porte.',
+      'Me chamo Paulo. Gosto de sistema bem arquitetado, camada separada e código que a próxima pessoa consegue ler. Moro no interior do Espírito Santo e trabalho com Java/Spring Boot e PHP (Symfony e Laravel) em projetos reais — de controle de estoque e SaaS de crediário a um sistema educacional e uma plataforma para um projeto social.',
     'about.p2':
       'Cuido da stack inteira do back-end: modelagem de dados, segurança, migrations, Docker e pipeline. Qualidade não é etapa final aqui — é como o projeto começa.',
 
@@ -38,8 +38,8 @@ export const ui = {
     'skills.title': 'O que eu uso no dia a dia',
 
     'projects.eyebrow': 'Projetos',
-    'projects.title': 'Cinco sistemas, não cinco tutoriais',
-    'projects.note': 'A maior parte roda em cliente e por isso é repositório privado. Clique para ver o detalhe de cada um.',
+    'projects.title': 'Sistemas reais que resolvem problemas',
+    'projects.note': 'De sistemas para clientes a uma plataforma social de código aberto. Clique para ver os detalhes e acessar cada projeto.',
 
     'contact.title': 'Vamos conversar?',
     'contact.desc':
@@ -52,6 +52,7 @@ export const ui = {
     'projeto.stack': 'Stack',
     'projeto.repoEyebrow': 'Código',
     'projeto.repo': 'Ver no GitHub',
+    'projeto.site': 'Acessar site',
     'projeto.others': 'Outros projetos',
     'projeto.status.private': 'Repositório privado',
     'projeto.status.public': 'Repositório público',
@@ -82,7 +83,7 @@ export const ui = {
     'about.eyebrow': 'About',
     'about.title': 'From domain design to the container in production',
     'about.p1':
-      "I'm Paulo. I like well-architected systems, clean layers and code the next person can actually read. I live in the countryside of Espírito Santo, Brazil, and work with Java/Spring Boot and PHP/Symfony on real projects — from inventory control and an installment-credit SaaS to a mid-sized educational system.",
+      "I'm Paulo. I like well-architected systems, clean layers and code the next person can actually read. I live in the countryside of Espírito Santo, Brazil, and work with Java/Spring Boot and PHP (Symfony and Laravel) on real projects — from inventory control and an installment-credit SaaS to an educational system and a platform for a social initiative.",
     'about.p2':
       'I own the whole back-end stack: data modeling, security, migrations, Docker and pipeline. Quality is not a final step here — it is how the project starts.',
 
@@ -90,8 +91,8 @@ export const ui = {
     'skills.title': 'What I work with every day',
 
     'projects.eyebrow': 'Projects',
-    'projects.title': 'Five systems, not five tutorials',
-    'projects.note': 'Most of them run for clients, which is why the repos are private. Click any one for the details.',
+    'projects.title': 'Real systems solving real problems',
+    'projects.note': 'From client systems to an open-source platform for a social initiative. Open any project for details and links.',
 
     'contact.title': "Let's talk?",
     'contact.desc':
@@ -104,6 +105,7 @@ export const ui = {
     'projeto.stack': 'Stack',
     'projeto.repoEyebrow': 'Code',
     'projeto.repo': 'View on GitHub',
+    'projeto.site': 'Visit website',
     'projeto.others': 'Other projects',
     'projeto.status.private': 'Private repository',
     'projeto.status.public': 'Public repository',
