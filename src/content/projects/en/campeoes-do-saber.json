@@ -1,0 +1,13 @@
+{
+  "title": "Campeões do Saber",
+  "badge": "Social impact",
+  "description": "Platform for the Campeões do Saber Association in Ponto Belo, Brazil, with a public website and free sign-ups for sports, culture and education activities. It includes a staff dashboard to organize registrations and classes, track lessons and attendance, with privacy and data-protection safeguards.",
+  "stack": ["PHP 8.4", "Laravel 13", "Filament 5", "Livewire 4", "PostgreSQL 17", "Docker", "Alpine.js", "LGPD"],
+  "status": "public",
+  "repoUrl": "https://github.com/PJJunio/campeoes-do-saber",
+  "siteUrl": "https://campeoesdosaber.com.br",
+  "image": "/IMG/campeoes-do-saber.jpg",
+  "detailImage": "/IMG/campeoes-do-saber.jpg",
+  "logo": "/IMG/campeoes-do-saber-logo.png",
+  "order": 6
+}
